@@ -1,0 +1,29 @@
+# Database — contains real operational data; never commit
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Claude dev config — contains machine-specific absolute paths
+.claude/
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Environment / secrets — API keys go here, never commit
+.env
+.env.*
+*.env
+
+# macOS
+.DS_Store
